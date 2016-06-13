@@ -1,1 +1,1 @@
-[Please see README.rst for documentation](https://github.com/ritchielawrence/cmdow/blob/master/README.rst)
+Please see [http://ritchielawrence.github.io/cmdow/](https://ritchielawrence.github.io/cmdow/) for documentation.
