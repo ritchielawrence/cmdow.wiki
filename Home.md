@@ -1,1 +1,1 @@
-Please see [http://ritchielawrence.github.io/cmdow/](https://ritchielawrence.github.io/cmdow/) for documentation.
+Please see [https://ritchielawrence.github.io/cmdow/](https://ritchielawrence.github.io/cmdow/) for documentation.
